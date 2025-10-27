@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;box-sizing: border-box;
+}
+.box{
+    background-color: rgb(178, 213, 237);
+   display: inline-block;
+    border-radius: 35px;
+    padding: 3px;
+}
+label{
+     display: inline-flex;
+    font-size: 13px;
+       width: 30px;
+    height: 30px;
+     border-radius: 50%;
+      align-items: center;
+    justify-content: center;
+
+    
+}
+input:checked+label{
+ 
+    background-color: white;
+}
